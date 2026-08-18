@@ -64,6 +64,14 @@ log(volume) = alpha
 .
 ├── collateral_analysis_v1.ipynb
 ├── collateral_analysis_v2.ipynb
+├── collateral_analysis_v2_new.ipynb
+├── collateral_comparison.ipynb
+├── data_comparison/
+│   ├── marketdata4.xlsx
+│   ├── summary_between_types.xlsx
+│   └── summary_between_shares.xlsx
+├── pics_comparison_default/
+├── pics_comparison_logorithm/
 ├── data/
 │   ├── collateral_analisis_marketdata.csv
 │   ├── collateral_metadata.xlsx
@@ -155,6 +163,26 @@ LN_VOL_IMOEX_RUB = log(VALUE)
 - `results_v2.xlsx`
 
 В текущей структуре проекта актуальные файлы лежат в `data/`.
+
+### `collateral_analysis_v2_new.ipynb`
+
+Финальная версия расчета по рублевому объему торгов для 4 новых акций.
+
+Принцип тот же, что у `collateral_analysis_v2.ipynb`, но усовершенствована логика выбора временного промежутка:
+теперь он считается по рабочим дням (по датам датасета)
+
+
+### `collateral_comparison.ipynb` и связанные с ним файлы и папки
+
+Сравнение объемов торгов по анализирумемым акциям в v1, v2 и v2_new с визуализацией
+для подтверждения гипотезы об отсутствии влияния факта внедрения в обеспечение на объем торгов
+
+├── data_comparison/
+│   ├── marketdata4.xlsx
+│   ├── summary_between_types.xlsx
+│   └── summary_between_shares.xlsx
+├── pics_comparison_default/
+├── pics_comparison_logorithm/
 
 ## Отличия версий `v1` и `v2`
 
